@@ -51,6 +51,18 @@ hab meinen crossbow bei der flucht liegen lassen
 
 -1ac weil nat 1
 
+loot nach kampf:
+- 4 kleine essenzen (jeder eine)
+- knochen für eldras (bone, necrotic)
+- 3 gewebe (flesh,necrotic) für eimer
+
+rüstung repaired
+
+2 zeitungsartikel:
+- weitere verletzte durch nutztiere
+- wenn selbst getränke und gute musik die gemüter nicht mehr ermuntern können, erschreckende statistik zu tavernenschlägereien
+
+
 
 ###  **Protokoll:**
 
