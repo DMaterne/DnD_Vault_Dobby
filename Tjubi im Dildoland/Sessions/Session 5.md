@@ -40,6 +40,14 @@ am abend treffen mit neuen mitgliedern.
 
 bönki eldras, rüstung, laterne an der seite.
 
+level 3. schild bei andi bestellt
+
+ausrüsten. 7 tage reisen. back in der ruinenstadt.
+
+kaz und eimer fühlen belustigung, als würde jemand es witzig finden dass wir wieder back sind
+
+ich habe ankerstein an kaz gegeben
+
 
 ###  **Protokoll:**
 
