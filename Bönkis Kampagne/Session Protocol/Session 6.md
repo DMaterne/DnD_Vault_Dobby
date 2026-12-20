@@ -3,7 +3,7 @@
 Datum: DD.MM.YYYY
 Spieler: alle
 
-###  **Zusammenfassung letzte Session: [[Session 5]]**
+###  **Zusammenfassung letzte Session: [[Public/Bönkis Kampagne/Session Protocol/Session 5]]**
 
 ![[Public/Bönkis Kampagne/Session Protocol/Session 5#**Zusammenfassung **]]
 
