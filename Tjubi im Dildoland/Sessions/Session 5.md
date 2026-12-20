@@ -33,6 +33,9 @@ verkaufe siglinde die waage für 9,55 gold
 bönki neuer char:
 human champion fighter der bei aethusas family als soldat partolliert und gearbeitet hat. will aethusas körper bergen. 
 
+schoas:
+sohn von bernd.
+
 
 ###  **Protokoll:**
 
