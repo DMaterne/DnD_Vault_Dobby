@@ -47,6 +47,7 @@ ausrüsten. 7 tage reisen. back in der ruinenstadt.
 kaz und eimer fühlen belustigung, als würde jemand es witzig finden dass wir wieder back sind
 
 ich habe ankerstein an kaz gegeben
+hab meinen crossbow bei der flucht liegen lassen
 
 
 ###  **Protokoll:**
