@@ -13,7 +13,7 @@ con: 14
 int: 15
 wis: 10
 cha: 10
-hp_current: 25
+hp_current: 0
 hp_max: 27
 ac: 12
 speed: 30

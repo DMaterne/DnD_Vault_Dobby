@@ -75,7 +75,15 @@ neue notiz:
 die horde ist vor dem tor und sie wird bald durchbrechen. wenn ich das überlebe werde ich dich heiraten
 
 jagen geist
+rip günther und kaz
 
+eimer nimmt alle essenzen, +7
+
+- +1 sehne (necrotic, flesh)
+- arm vom coolen bro (necrotic, fleshy)
+- schwabbelmagen (fleshy, necrotic)
+
+amethist zu bönki
 
 
 
