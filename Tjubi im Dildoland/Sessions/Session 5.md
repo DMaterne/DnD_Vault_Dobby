@@ -34,7 +34,11 @@ bönki neuer char:
 human champion fighter der bei aethusas family als soldat partolliert und gearbeitet hat. will aethusas körper bergen. 
 
 schoas:
-sohn von bernd.
+sohn von bernd. gibt sich als güntha aus damit er mit darf
+
+am abend treffen mit neuen mitgliedern. 
+
+bönki eldras, rüstung, laterne an der seite.
 
 
 ###  **Protokoll:**
