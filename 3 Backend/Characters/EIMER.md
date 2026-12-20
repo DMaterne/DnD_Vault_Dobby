@@ -1,8 +1,8 @@
 ---
 name: Eimer
 class: Artificer
-subclass:
-level: 2
+subclass: Armorer
+level: 3
 race: Warforged
 background: Public/3 Backend/Backgrounds/Soldier.md
 alignment: Lawful Neutral
@@ -13,8 +13,8 @@ con: 14
 int: 15
 wis: 10
 cha: 10
-hp_current: 9
-hp_max: 19
+hp_current: 27
+hp_max: 27
 ac: 12
 speed: 30
 hit_dice: 1d8
@@ -118,6 +118,7 @@ hp_temp: 0
 actions:
   - Public/3 Backend/Actions/Opportunity Attack.md
   - Public/3 Backend/Actions/Unarmed Strike.md
+  - Public/3 Backend/Actions/Thunder Gauntlets.md
 spells:
   - Public/3 Backend/Spells/Absorb Elements.md
   - Public/3 Backend/Spells/Thunderclap.md
