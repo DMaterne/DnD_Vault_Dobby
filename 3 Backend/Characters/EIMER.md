@@ -13,7 +13,7 @@ con: 14
 int: 15
 wis: 10
 cha: 10
-hp_current: 27
+hp_current: 24
 hp_max: 27
 ac: 12
 speed: 30
@@ -115,7 +115,7 @@ features:
   - Public/3 Backend/Features/Integrated Protection.md
   - Public/3 Backend/Features/Magical Tinkering.md
   - Public/3 Backend/Features/Defensive Field.md
-hp_temp: 3
+hp_temp: 0
 actions:
   - Public/3 Backend/Actions/Opportunity Attack.md
   - Public/3 Backend/Actions/Unarmed Strike.md

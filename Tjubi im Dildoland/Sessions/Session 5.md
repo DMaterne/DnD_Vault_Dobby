@@ -49,6 +49,8 @@ kaz und eimer fühlen belustigung, als würde jemand es witzig finden dass wir w
 ich habe ankerstein an kaz gegeben
 hab meinen crossbow bei der flucht liegen lassen
 
+-1ac weil nat 1
+
 
 ###  **Protokoll:**
 
