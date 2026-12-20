@@ -26,6 +26,13 @@ eimer zu andi kaz zu seinen friends
 
 neue mission: rießen metallpenis bauen und ihn makkus der große taufen
 
+hab andi alle 6 kl essenzen von eimer gegeben
+
+verkaufe siglinde die waage für 9,55 gold
+
+bönki neuer char:
+human champion fighter der bei aethusas family als soldat partolliert und gearbeitet hat. will aethusas körper bergen. 
+
 
 ###  **Protokoll:**
 
