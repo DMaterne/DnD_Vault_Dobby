@@ -9,6 +9,19 @@ Spieler: alle
 
 ###  **Session Notizen (raw):**
 
+Wollen monster clearen
+Bönki geht vor
+Frisst nat20 und dieded 
+rip aethusa
+makkus geht zu boden
+makkus wird zu blob
+rip makkus
+kaz schnappt eimer und ankerstein und wir gehen zurück
+
+sind wieder am großen baum
+gehen zum rathaus
+auf zu bernd
+
 
 
 ###  **Protokoll:**
