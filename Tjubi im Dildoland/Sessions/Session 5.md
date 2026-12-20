@@ -21,7 +21,8 @@ kaz schnappt eimer und ankerstein und wir gehen zurück
 sind wieder am großen baum
 gehen zum rathaus
 auf zu bernd
-
+berichten
+eimer zu andi kaz zu seinen friends
 
 
 ###  **Protokoll:**
