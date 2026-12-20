@@ -24,6 +24,8 @@ auf zu bernd
 berichten
 eimer zu andi kaz zu seinen friends
 
+neue mission: rießen metallpenis bauen und ihn makkus der große taufen
+
 
 ###  **Protokoll:**
 
