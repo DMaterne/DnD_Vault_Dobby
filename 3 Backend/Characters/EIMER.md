@@ -13,7 +13,7 @@ con: 14
 int: 15
 wis: 10
 cha: 10
-hp_current: 20
+hp_current: 25
 hp_max: 27
 ac: 12
 speed: 30
@@ -43,7 +43,7 @@ sleight_of_hand_prof: false
 stealth_prof: false
 survival_prof: false
 spell_slots_used:
-  "1": 1
+  "1": 3
   "2": 0
   "3": 0
   "4": 0
@@ -166,7 +166,7 @@ resources:
 item_resources:
   Public/3 Backend/Items/Armor of magical Strenght.md::17::0:
     armor_of_magical_strength:
-      used: 1
+      used: 2
 ---
 # Bilder
 

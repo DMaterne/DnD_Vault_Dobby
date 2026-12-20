@@ -61,6 +61,20 @@ rüstung repaired
 2 zeitungsartikel:
 - weitere verletzte durch nutztiere
 - wenn selbst getränke und gute musik die gemüter nicht mehr ermuntern können, erschreckende statistik zu tavernenschlägereien
+- 2 essenzen (1xgüntha, 1xeimer)
+- +1x sehne eimer
+- 3x klaue (common,bone,necrotic) eldras
+- 1x klarer diamant eldras
+
+neuer artikel:
+bei gott, wenn sich dieses skelettungeheuer uns zuwendet werden wir keine minute durchhalten
+
+- klarer amethyst kaz
+
+neue notiz:
+die horde ist vor dem tor und sie wird bald durchbrechen. wenn ich das überlebe werde ich dich heiraten
+
+
 
 
 
