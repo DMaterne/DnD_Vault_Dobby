@@ -114,7 +114,8 @@ inventory:
 features:
   - Public/3 Backend/Features/Integrated Protection.md
   - Public/3 Backend/Features/Magical Tinkering.md
-hp_temp: 0
+  - Public/3 Backend/Features/Defensive Field.md
+hp_temp: 3
 actions:
   - Public/3 Backend/Actions/Opportunity Attack.md
   - Public/3 Backend/Actions/Unarmed Strike.md
@@ -159,7 +160,9 @@ species_choices:
   skill_proficiency: acrobatics
   tool_proficiency: cartographers_tools
   extra_language: Celestial
-resources: {}
+resources:
+  armor_of_magical_strength:
+    used: 1
 item_resources:
   Public/3 Backend/Items/Armor of magical Strenght.md::17::0:
     armor_of_magical_strength:
