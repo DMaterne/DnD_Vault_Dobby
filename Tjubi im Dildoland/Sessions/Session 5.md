@@ -74,6 +74,7 @@ bei gott, wenn sich dieses skelettungeheuer uns zuwendet werden wir keine minute
 neue notiz:
 die horde ist vor dem tor und sie wird bald durchbrechen. wenn ich das überlebe werde ich dich heiraten
 
+jagen geist
 
 
 
